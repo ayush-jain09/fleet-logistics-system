@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@layer base {
+  :root {
+    /* Light theme (modern, airy) */
+    --background: 210 60% 98%;
+    --foreground: 215 14% 12%;
+
+    --card: 210 20% 100%;
+    --card-foreground: 215 14% 12%;
+
+    --popover: 210 20% 100%;
+    --popover-foreground: 215 14% 12%;
+
+    --primary: 204 86% 40%;
+    --primary-foreground: 222 30% 6%;
+
+    --secondary: 260 60% 42%;
+    --secondary-foreground: 222 30% 6%;
+
+    --muted: 210 16% 96%;
+    --muted-foreground: 215 14% 40%;
+
+    --accent: 150 60% 42%;
+    --accent-foreground: 222 30% 6%;
+
+    --destructive: 0 78% 48%;
+    --destructive-foreground: 210 20% 98%;
+
+    --border: 210 16% 90%;
+    --input: 210 16% 96%;
+    --ring: 204 86% 40%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 210 60% 98%;
+    --sidebar-foreground: 215 14% 30%;
+    --sidebar-primary: 204 86% 40%;
+    --sidebar-primary-foreground: 222 30% 6%;
+    --sidebar-accent: 260 60% 96%;
+    --sidebar-accent-foreground: 215 14% 12%;
+    --sidebar-border: 210 16% 92%;
+    --sidebar-ring: 204 86% 40%;
+
+    --status-available: 142 70% 35%;
+    --status-on-trip: 204 86% 40%;
+    --status-in-shop: 0 70% 45%;
+    --status-retired: 220 10% 45%;
+    --status-on-duty: 142 70% 35%;
+    --status-off-duty: 38 90% 40%;
+    --status-suspended: 0 70% 45%;
+
+    --chart-1: 204 86% 40%;
+    --chart-2: 142 70% 35%;
+    --chart-3: 38 90% 40%;
+    --chart-4: 0 70% 45%;
+    --chart-5: 280 70% 45%;
+  }
+
+  .dark {
+    --background: 222 30% 6%;
+    --foreground: 210 20% 95%;
+
+    --card: 222 25% 9%;
+    --card-foreground: 210 20% 95%;
+
+    --popover: 222 25% 9%;
+    --popover-foreground: 210 20% 95%;
+
+    --primary: 185 70% 45%;
+    --primary-foreground: 222 30% 6%;
+
+    --secondary: 220 20% 14%;
+    --secondary-foreground: 210 20% 90%;
+
+    --muted: 220 15% 16%;
+    --muted-foreground: 215 15% 55%;
+
+    --accent: 185 60% 35%;
+    --accent-foreground: 210 20% 95%;
+
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 210 20% 95%;
+
+    --border: 220 15% 18%;
+    --input: 220 15% 18%;
+    --ring: 185 70% 45%;
+
+    --sidebar-background: 222 30% 4%;
+    --sidebar-foreground: 210 20% 80%;
+    --sidebar-primary: 185 70% 45%;
+    --sidebar-primary-foreground: 222 30% 6%;
+    --sidebar-accent: 220 20% 12%;
+    --sidebar-accent-foreground: 210 20% 90%;
+    --sidebar-border: 220 15% 14%;
+    --sidebar-ring: 185 70% 45%;
+
+    --status-available: 142 70% 45%;
+    --status-on-trip: 210 80% 55%;
+    --status-in-shop: 0 70% 55%;
+    --status-retired: 220 10% 45%;
+    --status-on-duty: 142 70% 45%;
+    --status-off-duty: 38 90% 55%;
+    --status-suspended: 0 70% 55%;
+
+    --chart-1: 185 70% 45%;
+    --chart-2: 142 70% 45%;
+    --chart-3: 38 90% 55%;
+    --chart-4: 0 70% 55%;
+    --chart-5: 280 70% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
